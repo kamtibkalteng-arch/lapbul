@@ -1,0 +1,2 @@
+# lapbul
+contoh format lapbul
